@@ -212,6 +212,7 @@ I am open to opportunities, technical discussions, and collaboration on interest
 
 💻 **GitHub:** [jaloliddin571](https://github.com/jaloliddin571)
 
-🔗 **LinkedIn:** [Connect with me](https://linkedin.com/in/YOUR-LINK)
+🔗 **LinkedIn:** [Jaloliddin Bobomurodov](https://www.linkedin.com/in/jaloliddin-bobomurodov-636770400/)
+
 
 \<p align="center">   \<b>Building useful products. Learning every day. Growing as an engineer. 🚀\</b> \</p>
